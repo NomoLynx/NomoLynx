@@ -9,5 +9,6 @@ The Rust side of the project also includes `rust_macro` and `rust_macro_internal
 ## Conference PPT
 
 - [RustLab 2026 — Rethinking Pattern Matching: Flowcharts and PEG Parsing in a RISC-V C Compiler](Conference%20PPT/Rustlab%20Italy%202026/Rustlab2026.pptx)
+- [Oxidize 2026 — A RISC-V Assembler and Linker Using Rust Macros, Data and Diagrams" by Tao Liu](https://youtu.be/3fjI8PFPX38?si=6xMJMJQcLnTtGIcq)
 
 This repository is the home for the full project ecosystem, combining the assembler, linker, Clang integration, and Rust macro infrastructure into a single development workspace.
