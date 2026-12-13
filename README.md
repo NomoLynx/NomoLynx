@@ -10,5 +10,8 @@ This repository is the home for the full project ecosystem, combining the assemb
 
 ## Conference PPT & Video
 
-- [RustLab 2026 — Rethinking Pattern Matching: Flowcharts and PEG Parsing in a RISC-V C Compiler](Conference%20PPT/Rustlab%20Italy%202026/Rustlab2026.pptx)
+
 - [Oxidize 2026 — A RISC-V Assembler and Linker Using Rust Macros, Data and Diagrams](https://youtu.be/3fjI8PFPX38?si=6xMJMJQcLnTtGIcq)
+- [Oxidize 2026 — A RISC-V Assembler and Linker Using Rust Macros, Data and Diagrams](Conference%20PPT/Oxidize%20Germany%202026/A%20RISC-V%20Assembler%20and%20Linker%20Using%20Rust%20Macros%20v3.pdf)
+- [RustLab 2026 — Rethinking Pattern Matching: Flowcharts and PEG Parsing in a RISC-V C Compiler](Conference%20PPT/Rustlab%20Italy%202026/Rustlab2026.pdf)
+ 
