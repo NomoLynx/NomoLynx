@@ -22,6 +22,8 @@ Additional components of the workspace may exist in private repositories and are
 
 NomoLynx is an active research and engineering project, not a drop-in replacement for a complete upstream toolchain. Coverage and interoperability vary across projects and revisions. Public component maturity should be checked from each repository's current source, tests, and license.
 
+VS Code tooling is actively under development. Stronger RISC-V linting, debugging, emulator integration, C language compiler support, and CLR tooling are key in-progress goals.
+
 The repository's project test record is maintained in [test_record.md](test_record.md).
 
 ## Conference PPT and video
