@@ -1,17 +1,31 @@
 # NomoLynx
 
-NomoLynx is a RISC-V development platform focused on building a complete low-level toolchain for assembly, linking, and native code generation. The project brings together RISC-V assembly tooling, linker infrastructure, and Clang-based compiler integration to support experimentation with embedded and system-level software.
+NomoLynx is an experimental RISC-V software and toolchain project built primarily in Rust. It explores assembly and linking, C and CIL/IR compilation, code generation, simulation, debugging, data-driven macros, and developer tooling. The public work is most useful for RV64/RV32 research, bare-metal builds, compiler experiments, ISA coverage, and reproducible RISC-V demonstrations.
 
-The codebase includes `riscv_asm_lib` for RISC-V assembly parsing and code generation, linker-related components for ELF and binary linking workflows, and compiler-facing support around Clang so C/C++ sources can be mapped into the RISC-V execution model. Together these components form a practical environment for exploring custom toolchain behavior and code generation pipelines.
+This repository serves as the project's public homepage. The NomoLynx organization also publishes the following public repositories:
 
-The Rust side of the project also includes `rust_macro` and `rust_macro_internal`, which provide procedural macro support to help generate and simplify Rust code used across the toolchain. These macros are designed to support compiler, parser, and code-generation work in a cleaner and more reusable way during Rust development.
+- [riscv_asm_lib](https://github.com/NomoLynx/riscv_asm_lib) — Rust RISC-V assembler and linker support for RV32/RV64 assembly, ELF output, and related toolchain workflows.
+- [core_utils](https://github.com/NomoLynx/core_utils) — Shared Rust utilities for NomoLynx projects.
+- [rust_macro](https://github.com/NomoLynx/rust_macro) — Public Rust macro utilities intended to reduce boilerplate.
+- [rust_macro_internal](https://github.com/NomoLynx/rust_macro_internal) — Public procedural-macro implementation and generated-code support.
 
-This repository is the home for the full project ecosystem, combining the assembler, linker, Clang integration, and Rust macro infrastructure into a single development workspace.
+Additional components of the workspace may exist in private repositories and are intentionally omitted here. Repository visibility can change; check [the NomoLynx organization](https://github.com/NomoLynx) for the current public catalog.
 
-## Conference PPT & Video
+## Main workflows
 
+- Assemble and link RISC-V assembly through the public [`riscv_asm_lib`](https://github.com/NomoLynx/riscv_asm_lib) crate.
+- Reuse shared infrastructure from [`core_utils`](https://github.com/NomoLynx/core_utils).
+- Explore Rust ergonomics through [`rust_macro`](https://github.com/NomoLynx/rust_macro) and [`rust_macro_internal`](https://github.com/NomoLynx/rust_macro_internal).
+- Visit the [public NomoLynx organization](https://github.com/NomoLynx) for repository and release updates.
 
-- [Oxidize 2026 Video — A RISC-V Assembler and Linker Using Rust Macros, Data and Diagrams](https://youtu.be/3fjI8PFPX38?si=6xMJMJQcLnTtGIcq)
+## Status
+
+NomoLynx is an active research and engineering project, not a drop-in replacement for a complete upstream toolchain. Coverage and interoperability vary across projects and revisions. Public component maturity should be checked from each repository's current source, tests, and license.
+
+The repository's project test record is maintained in [test_record.md](test_record.md).
+
+## Conference PPT and video
+
+- [Oxidize 2026 video — A RISC-V Assembler and Linker Using Rust Macros, Data and Diagrams](https://youtu.be/3fjI8PFPX38)
 - [Oxidize 2026 — A RISC-V Assembler and Linker Using Rust Macros, Data and Diagrams](Conference%20PPT/Oxidize%20Germany%202026/A%20RISC-V%20Assembler%20and%20Linker%20Using%20Rust%20Macros%20v3.pdf)
 - [RustLab 2026 — Rethinking Pattern Matching: Flowcharts and PEG Parsing in a RISC-V C Compiler](Conference%20PPT/Rustlab%20Italy%202026/Rustlab2026.pdf)
- 
